@@ -1,0 +1,7 @@
+package com.bytecorener.wmsapi.Repository;
+
+import com.bytecorener.wmsapi.Entity.Customer;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CustomerRepository extends JpaRepository<Customer, Long> {
+}
